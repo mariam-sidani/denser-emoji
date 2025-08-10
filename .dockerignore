@@ -1,0 +1,24 @@
+.git
+.gitignore
+.gitlab-ci.yml
+
+<<<<<<< HEAD
+.next/
+node_modules/
+public/__ENV.js
+.env.local
+=======
+.env.local
+
+.idea
+.turbo
+**/.turbo
+**/.next
+**/node_modules
+node_modules
+**/public/auth/worker.js
+ssl
+
+**/playwright-report
+**/test-results
+>>>>>>> c24b05d (Add my project files)
